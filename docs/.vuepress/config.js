@@ -21,6 +21,9 @@ module.exports = ctx => ({
             'script', { src: "/script/google-analytics.js" },
         ],
         [
+            'script', { src: "/script/ddnsto-outbound.js", defer: true },
+        ],
+        [
             'script', { src: "https://assets.koolcenter.com/linkease-navigation-script/main.js?v=5", defer: true },
         ],
         [
