@@ -21,7 +21,7 @@
 **问题：** Token 填写错误或过期
 
 **检查方法：**
-- 登录 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) 
+- 登录 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login)
 - 查看令牌页面，确认 Token 是否正确
 - 对比设备上填写的 Token 是否一致
 

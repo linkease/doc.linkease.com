@@ -39,7 +39,7 @@
 
 ### 3. 配置 DDNSTO
 
-安装好后，Token 处填入你的令牌（从 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) 获取），填入提交即可。
+安装好后，Token 处填入你的令牌（从 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) 获取），填入提交即可。
 
 * QNAP 的域名端口是 8080，比如配置内网地址为：`http://127.0.0.1:8080`
 

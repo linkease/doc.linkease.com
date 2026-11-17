@@ -9,7 +9,7 @@
 
 ### 1. 准备令牌
 
-1. 打开 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login)
+1. 打开 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login)
 2. 微信扫码登录
 3. 点击右上角 → "令牌"，复制你的令牌
 

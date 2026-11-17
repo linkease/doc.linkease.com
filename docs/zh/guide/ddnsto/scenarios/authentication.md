@@ -39,7 +39,7 @@ DDNSTO 在保护用户数据安全同时也要避免恶意分享不良内容带�
 
 - [易有云APP下载](https://doc.linkease.com/downloads/)，安装易有云 APP 后，先注册登录；
 
-- 登录到[DDNSTO 控制台](https://www.ddnsto.com/app/#/login)，右上角用户头像，选择「个人资料」 → 配置易有云 APP → 立即配置，弹出一个二维码界面；
+- 登录到[DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login)，右上角用户头像，选择「个人资料」 → 配置易有云 APP → 立即配置，弹出一个二维码界面；
 
 ![访问成功](../resources/Authentication/00.png)
 
@@ -70,7 +70,7 @@ DDNSTO 在保护用户数据安全同时也要避免恶意分享不良内容带�
 
 #### 如何配置：
 
-1、[DDNSTO 控制台](https://www.ddnsto.com/app/#/login) → 设备工作台 → 点击选择设备 → 右侧 ⋯ 按钮 → IP 白名单 → 配置：
+1、[DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) → 设备工作台 → 点击选择设备 → 右侧 ⋯ 按钮 → IP 白名单 → 配置：
 
 ![访问成功](../resources/Authentication/ip01.png)
 
@@ -97,7 +97,7 @@ DDNSTO 在保护用户数据安全同时也要避免恶意分享不良内容带�
 
 #### 如何标记：
 
-1、[DDNSTO 控制台](https://www.ddnsto.com/app/#/login) → 设备工作台 → 点击选择设备，在需要标记外网域名的右侧，点击对应域名的「标记客户端」按钮：
+1、[DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) → 设备工作台 → 点击选择设备，在需要标记外网域名的右侧，点击对应域名的「标记客户端」按钮：
 
 ![访问成功](../resources/Authentication/tag01.png)
 

@@ -121,7 +121,7 @@
 
 ### 2. 添加远程开机
 
-登录 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) → 选择设备 → 远程应用 → 点击 "添加应用" → 选择 **"远程开机"**
+登录 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) → 选择设备 → 远程应用 → 点击 "添加应用" → 选择 **"远程开机"**
 
 ![添加远程下载](../resources/cloudapp/cloudapp-aria2-3.jpeg)
 

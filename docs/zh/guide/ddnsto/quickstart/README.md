@@ -25,7 +25,7 @@ DDNSTO 是一款**内网穿透工具**，让你在外网也能访问家里的设
 
 ## 第 1 步：获取令牌(Token)
 
-1. 打开 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login)
+1. 打开 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login)
 2. 微信扫码登录
 3. 右上角"令牌" → 点击「复制」令牌
 
@@ -78,7 +78,7 @@ DDNSTO 是一款**内网穿透工具**，让你在外网也能访问家里的设
 
 ## 第 3 步：配置外网域名
 
-1. 回到 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login)
+1. 回到 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login)
 2. 等待你的设备出现在设备管理（约 1 分钟）
 3. 点击设备 → 「外网域名」 → **"+添加域名"** 
 

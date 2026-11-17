@@ -59,7 +59,7 @@ DDNSTO 文件管理功能让你可以在浏览器中远程访问：
 
 ## 添加文件管理协议
 
-登录 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) → 选择设备 → **"文件管理"** → **"添加文件管理"**
+登录 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) → 选择设备 → **"文件管理"** → **"添加文件管理"**
 
 ![添加文件管理](../resources/ddnstofile/7.png)
 

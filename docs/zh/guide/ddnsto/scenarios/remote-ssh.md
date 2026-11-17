@@ -42,7 +42,7 @@ systemctl enable sshd
 
 ### 2. DDNSTO 添加远程 SSH
 
-登录 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) → 选择设备 → 远程应用 → 点击 "添加应用" → 选择 **"SSH"**
+登录 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) → 选择设备 → 远程应用 → 点击 "添加应用" → 选择 **"SSH"**
 
 ![添加远程下载](../resources/cloudapp/cloudapp-aria2-3.jpeg)
 

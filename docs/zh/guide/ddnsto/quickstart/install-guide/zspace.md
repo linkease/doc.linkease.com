@@ -39,7 +39,7 @@
 
 ### 4. 配置环境变量
 
-配置环境，Token 处填入你的令牌（从 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) 获取）：
+配置环境，Token 处填入你的令牌（从 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) 获取）：
 
 ![配置Token](../../resources/koolshare_merlin/zspace3.jpg)
 
