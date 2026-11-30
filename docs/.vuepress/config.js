@@ -235,6 +235,7 @@ module.exports = ctx => ({
                                         ["scenarios/", "场景总览"],
                                         ["scenarios/basics", "新手学院"],
                                         ["scenarios/authentication", "身份验证"],
+                                        ["scenarios/tcp", "TCP 端口转发"],
                                         ["scenarios/deviceid", "设备编号"],
                                         ["scenarios/nas-remote-access", "NAS 远程访问"],
                                         ["scenarios/remote-download", "远程下载"],
@@ -295,6 +296,13 @@ module.exports = ctx => ({
                                 },
                                 {
                                     title: "更新日志", collapsable: true, children: [
+                                        ["changelog/20261106", "v25.12.6 - 20261106"],
+                                        ["changelog/20261030", "v25.12.6 - 20261030"],
+                                        ["changelog/20261023", "v25.12.6 - 20261023"],
+                                        ["changelog/20261013", "v25.12.5 - 20261013"],
+                                        ["changelog/20260924", "v25.12.5 - 20260924"],
+                                        ["changelog/20260911", "v25.12.5 - 20260911"],
+                                        ["changelog/20261013", "v24.10.8 - 20261013"],
                                         ["changelog/20260814", "v24.10.8 - 20260814"],
                                         ["changelog/20260731", "v24.10.8 - 20260731"],
                                         ["changelog/20260703", "v24.10.7 - 20260703"],
