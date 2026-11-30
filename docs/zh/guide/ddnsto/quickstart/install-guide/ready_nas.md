@@ -45,7 +45,7 @@
 
 ### 3. 配置 Token
 
-安装完成后，打开 DDNSTO 应用，Token 处填入你的令牌（从 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) 获取）。
+安装完成后，打开 DDNSTO 应用，Token 处填入你的令牌（从 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) 获取）。
 
 ![配置Token](../../resources/koolshare_merlin/readynas-token.jpg)
 

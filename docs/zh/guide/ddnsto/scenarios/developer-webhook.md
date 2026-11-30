@@ -74,7 +74,7 @@ docker run -d \
 
 ### 2. 添加域名映射
 
-1. 登录 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login)
+1. 登录 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login)
 2. 等待开发机设备上线
 3. 点击 **"+"** 添加映射
 

@@ -87,7 +87,7 @@ Forbidden Rejected request from RFC1918 IP to public server address
 
 #### 切换访问协议
 
-登录 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) → 选择设备 → 点击"显示 http/https"切换
+登录 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) → 选择设备 → 点击"显示 http/https"切换
 
 ![切换协议](../resources/koolshare_merlin/image-20210203001526915.png)
 

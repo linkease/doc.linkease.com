@@ -64,7 +64,7 @@
 
 **高级设置：**
 * **环境变量**：
-- 添加一个变量名"TOKEN"，值填入你的令牌（从 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) 获取）
+- 添加一个变量名"TOKEN"，值填入你的令牌（从 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) 获取）
 
 - 添加一个变量名"DEVICE_NAME"，值填入你的`<自定义唯一设备名称ID>`: 必须是英文字母、数字，不能为中文；比如：`abc9527`
 

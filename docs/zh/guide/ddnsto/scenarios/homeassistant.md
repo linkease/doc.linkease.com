@@ -7,7 +7,7 @@
 
 1、HomeAssistant 已部署，且能正常访问；
 
-2、登录 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) → 选择设备 → 外网域名，点击 **"+添加域名"** 
+2、登录 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) → 选择设备 → 外网域名，点击 **"+添加域名"**
 
 ![添加域名](../resources/scene/add.png)
 

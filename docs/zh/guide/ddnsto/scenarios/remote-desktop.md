@@ -59,7 +59,7 @@
 
 ### 2. 配置 DDNSTO 远程 RDP
 
-登录 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) → 选择设备 → 远程桌面 → "添加桌面" → 选择 **"远程RDP"**
+登录 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) → 选择设备 → 远程桌面 → "添加桌面" → 选择 **"远程RDP"**
 
 ![添加RDP](../resources/cloudapp/cloudapp-rdp5-1.jpg)
 
@@ -99,7 +99,7 @@
 
 ### 2. 配置 DDNSTO 远程 VNC
 
-登录 [DDNSTO 控制台](https://www.ddnsto.com/app/#/login) → 选择设备 → 远程桌面 → "添加桌面" → 选择 **"远程VNC"**
+登录 [DDNSTO 控制台](https://www.ddnsto.com/app/?utm_source=docs&utm_medium=documentation#/login) → 选择设备 → 远程桌面 → "添加桌面" → 选择 **"远程VNC"**
 
 ![添加RDP](../resources/cloudapp/cloudapp-rdp5-1.jpg)
 
