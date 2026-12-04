@@ -296,6 +296,7 @@ module.exports = ctx => ({
                                 },
                                 {
                                     title: "更新日志", collapsable: true, children: [
+                                        ["changelog/20261127", "v25.12.6 - 20261127"],
                                         ["changelog/20261106", "v25.12.6 - 20261106"],
                                         ["changelog/20261030", "v25.12.6 - 20261030"],
                                         ["changelog/20261023", "v25.12.6 - 20261023"],
